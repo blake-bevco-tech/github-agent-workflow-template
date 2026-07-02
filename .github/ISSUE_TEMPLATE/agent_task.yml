@@ -1,0 +1,20 @@
+name: Agent Task
+description: New task for Codex / Claude execution
+title: "[TASK]: "
+labels: ["agent-task"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      description: What is the goal of this task?
+      placeholder: Enter task details here...
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Acceptance Criteria
+      description: What conditions must be met for Claude to approve this PR?
+    validations:
+      required: true
